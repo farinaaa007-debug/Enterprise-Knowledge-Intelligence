@@ -1,0 +1,6 @@
+Enterprise Manager Policy
+
+Managers are responsible for reviewing employee leave requests.
+Managers can access management information and employee policy documents.
+Managers should approve or reject leave requests according to company rules.
+Management reports should be handled according to internal procedures.

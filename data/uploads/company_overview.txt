@@ -1,0 +1,4 @@
+Enterprise Knowledge Intelligence is the company's document-based knowledge platform.
+Employees can search company policies through the Enterprise Knowledge Intelligence system.
+The platform provides access to company information and employee policies.
+Managers can review company policy information and employee requests.

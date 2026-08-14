@@ -1,0 +1,5 @@
+Enterprise Administration Policy
+
+Administrators can access administrative information and system configuration.
+Administrators are responsible for maintaining system access and security.
+Administrative documents may contain information that should not be visible to ordinary employees.
